@@ -1,0 +1,6 @@
+{
+  "name": "Orvéa — Haute Joaillerie",
+  "description": "An interactive luxury high jewellery campaign featuring sculptural 18k gold pieces, 3D product inspection, scroll choreography, and a 360-degree viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
